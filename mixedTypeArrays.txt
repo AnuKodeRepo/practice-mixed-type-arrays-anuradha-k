@@ -1,0 +1,30 @@
+// Task 1: Create the Profile
+// Creating an array (or object structure depending on application needs,
+// but using a structured array containing the required elements as requested)
+let userProfile = [
+    "Jane Doe",                    // User name
+    28,                            // Age
+    "Active",                      // Subscription status
+    "New York, NY",                // User's location
+    ["Reading", "Hiking", "Coding"] // User's hobbies (at least two)
+];
+
+console.log("--- Task 2: Access and Log Profile Details ---");
+// The user's name (first element in the array)
+console.log("User Name:", userProfile[0]);
+
+// The second hobby from the hobbies array (hobbies are at index 4, and the second hobby is at index 1 of that inner array)
+console.log("Second Hobby:", userProfile[4][1]);
+
+
+console.log("\n--- Task 3: Modify the Profile ---");
+// Update the user's age to a new value (index 1)
+userProfile[1] = 29;
+
+// Add a new hobby to the hobbies array (index 4)
+userProfile[4].push("Photography");
+
+
+console.log("\n--- Task 4: Display the Updated Profile ---");
+// Log the entire updated profile to verify the changes
+console.log("Updated User Profile:", userProfile);

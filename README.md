@@ -1,1 +1,2 @@
 # practice-mixed-type-arrays-anuradha-k
+This project is a simple JavaScript program that stores and manages a user profile. It saves details like the user's name, age, subscription status, location, and hobbies. The program demonstrates how to create a data structure, access specific details, update information (such as age and hobbies), and display the final results in the console.
